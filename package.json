@@ -1,0 +1,27 @@
+{
+  "name": "ai-evals-harness",
+  "version": "1.0.0",
+  "description": "TypeScript evaluation harness for AI claim-triage workflow outputs",
+  "type": "module",
+  "scripts": {
+    "eval": "tsx src/index.ts",
+    "build": "tsc --noEmit",
+    "test": "npm run build && npm run eval"
+  },
+  "keywords": [
+    "ai",
+    "evaluation",
+    "claims",
+    "typescript",
+    "zod"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "dependencies": {
+    "zod": "^3.24.1"
+  }
+}

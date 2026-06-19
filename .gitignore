@@ -1,0 +1,7 @@
+node_modules/
+dist/
+reports/latest-report.json
+reports/latest-report.md
+*.log
+.env
+.DS_Store
